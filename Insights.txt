@@ -1,0 +1,11 @@
+Sales Analysis Insights
+
+The West region is the highest contributor to total sales, generating ₹710,219.68, followed closely by the East region with ₹660,589.36, indicating stronger market performance in these regions.
+
+The Consumer segment dominates sales across all regions, contributing ₹1,146,708.15, which is significantly higher than Corporate (₹682,211.83) and Home Office (₹423,687.43).
+
+Technology is the top-performing category, with total sales of ₹825,856.11, outperforming Furniture (₹723,538.48) and Office Supplies (₹703,212.82).
+
+The Central region records comparatively lower total sales (₹492,646.91), suggesting potential opportunities for targeted growth strategies.
+
+Sales are fairly balanced between Furniture and Office Supplies, indicating diversified demand rather than reliance on a single non-technology category.
